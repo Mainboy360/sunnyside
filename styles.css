@@ -141,3 +141,38 @@ img[src*="image-stand-out.jpg"] {
 .standout-and-para .learn-more {
     margin-top: 50px;
 }
+
+
+.graphics-design-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: url(images/desktop/image-graphic-design.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+
+.photography-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: url(images/desktop/image-photography.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+
+.graphics-and-photography-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(images/desktop/);
+}
+
+
