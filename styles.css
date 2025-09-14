@@ -1,0 +1,144 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+
+.sunny-side-container {
+    background-image: url(images/desktop/image-header.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    flex-direction: column;
+}
+
+.navigation-container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 30px 80px 30px 30px;
+
+}
+
+.links-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-left: auto;
+}
+
+button {
+    padding: 15px 35px;
+    border-radius: 30px;
+    background-color: hsla(0, 100%, 100%);
+    color: black;
+    border-style: none;
+    text-transform: uppercase;
+}
+
+
+
+.hero-image-container {
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    flex-direction: column;
+    align-items: center;
+    padding: 100px 0px 300px 0px;
+}
+
+.hero-image-container > h1 {
+    font-size: 4rem;
+    text-transform: uppercase;
+    color: hsl(0, 100%, 100%);
+}
+
+
+a {
+    color: hsl(0, 100%, 100%);
+    text-decoration: none;
+}
+
+
+
+.transform-your-brand-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+img[src*="image-transform.jpg"] {
+    margin-right: 0px;
+    width: 1000px;
+}
+
+.transform-your-brand-and-para {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 180px 100px 100px 150px;
+}
+
+.transform-your-brand-and-para > h1 {
+    font-size: 3.4rem;
+}
+
+.transform-your-brand-and-para > p {
+    font-size: 1.3rem;
+    margin-top: 20px;
+    line-height: 1.6;
+
+}
+
+.transform-your-brand-and-para > a {
+    color: black;
+    font-size: 1.2rem;
+    margin-top: 50px;
+    font-weight: 900;
+    text-decoration: underline;
+    text-decoration-color: yellow;
+    text-decoration-thickness: 3px;
+}
+
+.standout-container {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: center;
+}
+
+.standout-and-para {
+    padding: 0px 200px 0px 100px;
+}
+
+img[src*="image-stand-out.jpg"] {
+    margin-right: auto;
+}
+
+.standout-and-para > h1 {
+    font-size: 3.3rem;
+}
+
+.standout-and-para > p {
+    font-size: 1.3rem;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+.standout-and-para >  a {
+    color: black;
+    font-size: 1.2rem;
+    font-weight: 900;
+    text-decoration: underline;
+    text-decoration-color: pink;
+    text-decoration-thickness: 3px;
+}
+
+.standout-and-para .learn-more {
+    margin-top: 50px;
+}
