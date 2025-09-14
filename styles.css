@@ -71,9 +71,7 @@ a {
     align-items: flex-start;
 }
 
-img[src*="image-transform.jpg"] {
-    margin-right: 0px;
-}
+
 
 .transform-your-brand-and-para {
     display: flex;
@@ -115,9 +113,6 @@ img[src*="image-transform.jpg"] {
     padding: 0px 200px 0px 100px;
 }
 
-img[src*="image-stand-out.jpg"] {
-    margin-right: auto;
-}
 
 .standout-and-para > h1 {
     font-size: 3.3rem;
@@ -172,7 +167,43 @@ img[src*="image-stand-out.jpg"] {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-image: url(images/desktop/);
+}
+
+.photography-container .photography-header-para,
+.graphics-design-container .graphics-header-para {
+    padding: 100px;
+}
+
+.graphics-header-para,
+.photography-header-para {
+    margin-top: 400px;
+    text-align: center;
 }
 
 
+.graphics-header-para > p {
+    padding: 10px 120px 0px 120px;
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+.photography-header-para > p{
+    padding: 10px 90px 0px 90px;
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+
+.client-testimonial-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 200px;
+}
+
+.testimonial-from-clients {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
