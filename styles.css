@@ -246,3 +246,19 @@ img[src*="image-jennie.jpg"] {
     border-radius: 20px;
     padding: 60px;
 }
+
+
+.side-by-side-images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+img[src*="image-gallery-milkbottles.jpg"],
+img[src*="image-gallery-orange.jpg"],
+img[src*="image-gallery-cone.jpg"],
+img[src*="image-gallery-sugarcubes.jpg"] {
+    width: 380px;
+    height: 100%;
+}
