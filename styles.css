@@ -199,7 +199,7 @@ a {
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    margin-top: 200px;
+    margin-top: 150px;
 }
 
 .testimonial-from-clients {
@@ -252,7 +252,7 @@ img[src*="image-jennie.jpg"] {
     display: flex;
     justify-content: center;
     align-items: center;
-
+    margin-top: 100px;
 }
 
 img[src*="image-gallery-milkbottles.jpg"],
@@ -261,4 +261,47 @@ img[src*="image-gallery-cone.jpg"],
 img[src*="image-gallery-sugarcubes.jpg"] {
     width: 380px;
     height: 100%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 100px;
+    gap: 40px;
+    background-color:  hsl(167, 34%, 41%);
+    color: hsl(0, 0%, 6%);
+}
+
+
+.footer-container > h2 {
+    font-size: 2.5rem;
+}
+
+.footer-container  p {
+    font-size: 1.3rem;
+}
+
+
+
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.socials-handles {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+
+.icon-color {
+    filter: brightness(0) saturate(100%);
 }
