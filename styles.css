@@ -207,3 +207,42 @@ a {
     justify-content: center;
     align-items: center;
 }
+
+.testimonial-from-clients {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 200px 100px 200px;
+    margin-top: 10px;
+    gap: 50px;
+    text-align: center;
+}
+
+
+img[src*="image-emily.jpg"],
+img[src*="image-thomas.jpg"],
+img[src*="image-jennie.jpg"] {
+    border-radius: 50%;
+    width: 70px;
+    height: 100%;
+    margin-bottom: 20px;
+}
+
+
+.testimonial-from-clients p {
+    line-height: 1.5;
+}
+
+
+.clients-name {
+    margin-top: 50px;
+}
+
+
+.thomas-testimony, 
+.jennie-testimony,
+.emily-tesimony {
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 60px;
+}
